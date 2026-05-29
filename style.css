@@ -1,0 +1,47 @@
+body {
+	text-align: center;
+	background: #828383;
+	color: #fff;
+}
+
+.caja {
+	display: flex;
+	flex-direction: column;
+}
+
+a {
+	text-decoration: none;
+	color: white;
+	font-size: 30px;
+	margin: 10px 0;
+	padding: 10px 0;
+	border-radius: 10px;
+}
+
+.home {
+	background: #333;
+}
+
+.fb {
+	background: #0a67ee;
+}
+
+.ig {
+	background: linear-gradient(to top,  #fae714,#04186f,#f48a07, #d22e08);
+}
+
+.tw {
+	background: #42e8fe;
+}
+
+.yt {
+	background: #fb4b17;
+}
+
+.gl {
+	background: linear-gradient(#d82902,#0261d5,#f8ff04,#0acb1e);
+}
+
+.dc {
+	background: #5735fa;
+}
